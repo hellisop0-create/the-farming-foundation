@@ -1,0 +1,22 @@
+{
+  "maintenance": {
+    "CP": 10.0,
+    "NEL": 1.32
+  },
+  "lactation_low": {
+    "CP": 14.0,
+    "NEL": 1.52
+  },
+  "lactation_high": {
+    "CP": 17.0,
+    "NEL": 1.62
+  },
+  "fattening_low": {
+    "CP": 12.0,
+    "NEL": 1.45
+  },
+  "fattening_high": {
+    "CP": 14.0,
+    "NEL": 1.52
+  }
+}

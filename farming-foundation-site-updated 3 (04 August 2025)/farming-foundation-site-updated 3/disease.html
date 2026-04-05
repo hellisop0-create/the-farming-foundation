@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Disease Tracker | The Farming Foundation</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div style="background-color: azure;"></div>
+  <nav class="navbar" aria-label="Primary">
+    <div class="navbar-logo">
+      <a href="index.html" aria-label="Home" class="logo-text">
+        <h1>THE FARMING FOUNDATION</h1>
+      </a>
+    </div>
+    <button class="navbar-toggle" aria-label="Toggle navigation">☰</button>
+    <div class="navbar-menu" role="menubar">
+      <a role="menuitem" href="index.html">Home</a>
+      <a role="menuitem" href="about.html">About Us</a>
+      <a role="menuitem" href="feed.html">Feed Formulation</a>
+      <a role="menuitem" href="disease.html">Disease Tracker</a>
+      <a role="menuitem" href="contact.html">Contact Us</a>
+    </div>
+  </nav>
+</header>
+<div class="float-whatsapp" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+  <img src="assets/img/whatsapp-icon.png" alt="WhatsApp">
+</div>
+
+<main>
+  <section class="section">
+    <h1>Disease Tracker</h1>
+    <p>Select an animal species, tick the symptoms you observe, and click Diagnose. You'll see the top likely diseases along with preventive measures, vaccination guidance, and suggested treatment actions. Always confirm with a qualified veterinarian.</p>
+  </section>
+  <div id="disease-species" class="disease-species-grid"></div>
+  <div id="disease-symptoms" class="disease-symptoms"></div>
+  <button id="disease-run" type="button" class="primary" style="display:block;margin:1rem auto;padding:.75rem 2rem;">Diagnose</button>
+  <div id="disease-results" class="disease-results"></div>
+</main>
+
+<footer class="site-footer">
+  <footer style="color: aliceblue;"
+  <p>&copy; 2025 The Farming Foundation. All rights reserved.</p>
+  <footer style="color: aliceblue;"
+  <p>Educational decision-support only. Always consult your nutritionist or veterinarian before implementing rations or treatments.</p>
+</footer>
+<script src="assets/js/main.js" type="module"></script>
+
+<script src="assets/js/disease.js" type="module"></script>
+</body>
+</html>

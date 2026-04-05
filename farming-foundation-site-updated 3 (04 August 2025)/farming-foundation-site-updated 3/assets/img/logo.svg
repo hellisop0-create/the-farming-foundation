@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" aria-labelledby="title desc" role="img">
+<title id="title">The Farming Foundation Logo</title>
+<desc id="desc">Stylized cow and chicken silhouettes with site name</desc>
+<defs>
+  <linearGradient id="gg" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0%" stop-color="#0c7a0c"/>
+    <stop offset="100%" stop-color="#0077c8"/>
+  </linearGradient>
+</defs>
+<g fill="url(#gg)" stroke="none">
+  <path d="M20 60 Q10 40 20 20 Q40 0 60 20 Q80 40 60 60 Z" opacity=".9"/> <!-- cow head abstract -->
+  <circle cx="55" cy="25" r="5" fill="#fff"/>
+  <path d="M100 60 L110 30 L120 45 L130 25 L140 45 L150 30 L160 60 Z" opacity=".9"/> <!-- chicken comb abstract -->
+</g>
+<text x="170" y="50" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#0c7a0c">The</text>
+<text x="170" y="70" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#0077c8">Farming</text>
+<text x="170" y="30" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#0c7a0c">Foundation</text>
+</svg>

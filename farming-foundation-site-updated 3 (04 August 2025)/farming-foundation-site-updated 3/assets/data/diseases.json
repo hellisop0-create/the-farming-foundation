@@ -1,0 +1,154 @@
+{
+  "cattle": [
+    {
+      "name": "Mastitis",
+      "symptoms": [
+        "swollen udder",
+        "hot udder",
+        "flakes in milk",
+        "drop in milk"
+      ],
+      "prevention": "Maintain milking hygiene; post-milking teat dip; dry cow therapy.",
+      "vaccination": "Staph aureus bacterin where available.",
+      "treatment": "Culture-guided intramammary antibiotics; anti-inflammatory; frequent stripping."
+    },
+    {
+      "name": "Foot and Mouth Disease (FMD)",
+      "symptoms": [
+        "salivation",
+        "blisters mouth",
+        "lameness",
+        "fever"
+      ],
+      "prevention": "Biosecurity; restrict animal movement.",
+      "vaccination": "FMD vaccine per national schedule.",
+      "treatment": "Supportive; soft feed; wound care."
+    },
+    {
+      "name": "Hemorrhagic Septicemia (HS)",
+      "symptoms": [
+        "sudden fever",
+        "swelling throat",
+        "respiratory distress",
+        "sudden death"
+      ],
+      "prevention": "Avoid stress; good drainage.",
+      "vaccination": "Annual HS vaccine before monsoon.",
+      "treatment": "Early high-dose antibiotics (e.g., oxytetracycline) under vet supervision."
+    }
+  ],
+  "buffalo": [
+    {
+      "name": "Mastitis",
+      "symptoms": [
+        "swollen udder",
+        "flakes in milk",
+        "drop in milk"
+      ],
+      "prevention": "Hygienic milking; teat dip.",
+      "vaccination": "As for cattle where regionally advised.",
+      "treatment": "Vet-directed intramammary therapy."
+    },
+    {
+      "name": "Theileriosis",
+      "symptoms": [
+        "high fever",
+        "lymph node swelling",
+        "anemia",
+        "laboured breathing"
+      ],
+      "prevention": "Tick control.",
+      "vaccination": "Theileria parva vaccine in endemic zones.",
+      "treatment": "Buparvaquone; supportive care."
+    }
+  ],
+  "sheep": [
+    {
+      "name": "PPR (Peste des Petits Ruminants)",
+      "symptoms": [
+        "fever",
+        "nasal discharge",
+        "mouth lesions",
+        "diarrhea",
+        "sudden death"
+      ],
+      "prevention": "Quarantine new stock.",
+      "vaccination": "Live PPR vaccine annually.",
+      "treatment": "Supportive; rehydration."
+    },
+    {
+      "name": "Enterotoxemia",
+      "symptoms": [
+        "sudden death",
+        "convulsions",
+        "diarrhea"
+      ],
+      "prevention": "Gradual diet changes.",
+      "vaccination": "Clostridial 7-way or enterotoxemia toxoid.",
+      "treatment": "Antitoxin early; supportive."
+    }
+  ],
+  "goat": [
+    {
+      "name": "CCPP (Contagious Caprine Pleuropneumonia)",
+      "symptoms": [
+        "cough",
+        "laboured breathing",
+        "fever",
+        "nasal discharge"
+      ],
+      "prevention": "Isolate sick; improve ventilation.",
+      "vaccination": "CCPP vaccine where available.",
+      "treatment": "Tylosin / Oxytetracycline (vet)."
+    },
+    {
+      "name": "PPR",
+      "symptoms": [
+        "fever",
+        "nasal discharge",
+        "mouth lesions",
+        "diarrhea"
+      ],
+      "prevention": "Biosecurity.",
+      "vaccination": "Annual PPR vaccine.",
+      "treatment": "Supportive."
+    }
+  ],
+  "poultry": [
+    {
+      "name": "Newcastle Disease",
+      "symptoms": [
+        "twisted neck",
+        "green diarrhea",
+        "respiratory signs",
+        "sudden death"
+      ],
+      "prevention": "All-in all-out; biosecurity.",
+      "vaccination": "NDV live + killed per schedule.",
+      "treatment": "No specific; supportive."
+    },
+    {
+      "name": "Infectious Bursal Disease (Gumboro)",
+      "symptoms": [
+        "ruffled feathers",
+        "vent pecking",
+        "depression",
+        "mortality"
+      ],
+      "prevention": "Clean water; biosecurity.",
+      "vaccination": "IBD vaccine at hatchery/farm.",
+      "treatment": "Supportive; electrolytes."
+    },
+    {
+      "name": "Fowl Pox",
+      "symptoms": [
+        "scabs comb",
+        "lesions mouth",
+        "drop in production"
+      ],
+      "prevention": "Mosquito control.",
+      "vaccination": "Wing-web pox vaccine.",
+      "treatment": "Supportive; iodine on lesions."
+    }
+  ]
+}

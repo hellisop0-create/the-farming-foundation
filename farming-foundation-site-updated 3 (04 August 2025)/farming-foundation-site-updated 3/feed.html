@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feed Formulation | The Farming Foundation</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div style="background-color: azure;"></div>
+  <nav class="navbar" aria-label="Primary">
+    <div class="navbar-logo">
+      <a href="index.html" aria-label="Home" class="logo-text">
+        <h1>THE FARMING FOUNDATION</h1>
+      </a>
+    </div>
+    <button class="navbar-toggle" aria-label="Toggle navigation">☰</button>
+    <div class="navbar-menu" role="menubar">
+      <a role="menuitem" href="index.html">Home</a>
+      <a role="menuitem" href="about.html">About Us</a>
+      <a role="menuitem" href="feed.html">Feed Formulation</a>
+      <a role="menuitem" href="disease.html">Disease Tracker</a>
+      <a role="menuitem" href="contact.html">Contact Us</a>
+    </div>
+  </nav>
+</header>
+<div class="float-whatsapp" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+  <img src="assets/img/whatsapp-icon.png" alt="WhatsApp">
+</div>
+
+<main>
+  <section class="section">
+    <h1>Feed Formulation Calculator</h1>
+    <p>Select your animal type, batch size, and ingredients. Enter quantities (kg) and price per kg. Use the smart formulation buttons to balance crude protein (CP) and metabolizable energy (ME) to target levels and minimize cost.</p>
+  </section>
+
+  <div class="batch-selector">
+    <label for="batch-size">Batch Size (kg):</label>
+    <select id="batch-size">
+      <option value="40">40 kg (Dairy / Fattening Small Batch)</option>
+      <option value="50">50 kg (Poultry Batch)</option>
+      <option value="1000" selected>1000 kg (TMR / Bulk)</option>
+    </select>
+  </div>
+
+  <div class="tool-buttons">
+    <button type="button" data-mode="poultry" class="primary active">Poultry</button>
+    <button type="button" data-mode="ruminant" class="primary">Dairy Cow / Buffalo &amp; Fattening Cattle</button>
+    <button type="button" class="success" onclick="autoFormulate()">Smart Auto-Formulation</button>
+    <button type="button" class="warning" onclick="costFormulate()">Smart Cost-Effective Formulation</button>
+    <button type="button" class="danger" onclick="clearFormulation()">Clear</button>
+  </div>
+
+  <div id="poultry-panel">
+    <div class="form-inline">
+      <label for="poultry-type">Type:</label>
+      <select id="poultry-type">
+        <option value="layer" selected>Layer</option>
+        <option value="broiler">Broiler</option>
+      </select>
+    </div>
+    <div class="form-inline">
+      <label for="poultry-age">Age/Phase:</label>
+      <select id="poultry-age"></select>
+    </div>
+    <div class="form-inline">
+      <label for="poultry-prod">Layer Production:</label>
+      <select id="poultry-prod">
+        <option value="production_low">Low / Rearing</option>
+        <option value="production_peak">Peak Lay</option>
+        <option value="production_decline">Decline / Post-Peak</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="ruminant-panel" class="hidden">
+    <div class="form-inline">
+      <label for="rum-type">Production Level:</label>
+      <select id="rum-type">
+        <option value="maintenance">Maintenance</option>
+        <option value="lactation_low">Lactation - Low</option>
+        <option value="lactation_high">Lactation - High</option>
+        <option value="fattening_low">Fattening - Low</option>
+        <option value="fattening_high">Fattening - High</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="section table-responsive">
+    <table class="data-table" aria-describedby="ingredient-table-desc">
+      <caption id="ingredient-table-desc" style="text-align:left;font-weight:600;padding:.25rem 0;">Select ingredients and enter quantity (kg) as-fed and price per kg. Composition values shown are typical averages (DM basis except DM%).</caption>
+      <thead>
+        <tr>
+          <th>Select</th>
+          <th>Ingredient</th>
+          <th>Qty (kg as-fed)</th>
+          <th>Price/kg</th>
+          <th>DM %</th>
+          <th>CP % DM</th>
+          <th>ME kcal/kg DM*</th>
+          <th>Ca % DM</th>
+          <th>P % DM</th>
+        </tr>
+      </thead>
+      <tbody id="ingredient-body"></tbody>
+    </table>
+    <p style="font-size:.8rem;color:#555;margin-top:.25rem;">*ME values estimated from published tables &amp; TDN conversions; see documentation.</p>
+  </div>
+
+  <div class="section summary-cards">
+    <div class="summary-card"><h4>Total Batch (kg)</h4><div class="value" id="card-batch-wt">0</div></div>
+    <div class="summary-card"><h4>Dry Matter %</h4><div class="value" id="card-dm">0</div></div>
+    <div class="summary-card"><h4>CP % DM</h4><div class="value" id="card-cp">0</div></div>
+    <div class="summary-card"><h4>ME kcal/kg DM</h4><div class="value" id="card-me">0</div></div>
+    <div class="summary-card"><h4>Ca % DM</h4><div class="value" id="card-ca">0</div></div>
+    <div class="summary-card"><h4>P % DM</h4><div class="value" id="card-p">0</div></div>
+    <div class="summary-card"><h4>Cost Total</h4><div class="value" id="card-cost">0</div></div>
+  </div>
+
+  <div class="section">
+    <h2>Targets</h2>
+    <p>Based on your selections, the tool aims for: CP % = <span id="target-cp">--</span>, ME kcal/kg = <span id="target-me">--</span>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <footer style="color: aliceblue;"
+  <p>&copy; 2025 The Farming Foundation. All rights reserved.</p>
+  <footer style="color: aliceblue;"
+  <p>Educational decision-support only. Always consult your nutritionist or veterinarian before implementing rations or treatments.</p>
+</footer>
+<script src="assets/js/main.js" type="module"></script>
+
+<script src="assets/js/feedcalc.js" type="module"></script>
+</body>
+</html>
